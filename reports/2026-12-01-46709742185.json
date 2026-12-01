@@ -1,0 +1,153 @@
+{
+ "version": "x3-1.5",
+ "trading": true,
+ "startedAt": "2026-12-01T18:46:18.431Z",
+ "runId": "46709742185",
+ "phases": {
+  "pairs": {
+   "at": "2026-12-01T20:45:00.207Z",
+   "acts": [
+    {
+     "pair": "AXP/COF",
+     "pa": 315.09,
+     "pb": 183.45,
+     "act": "hold",
+     "spread": 0.09482491824284334,
+     "sigma": 0.039841
+    },
+    {
+     "pair": "BAC/JPM",
+     "pa": 48.72,
+     "pb": 324.34,
+     "act": "none",
+     "spread": -0.014557553745358831,
+     "sigma": 0.033676
+    },
+    {
+     "pair": "HD/SYK",
+     "pa": 356.085,
+     "pb": 315.945,
+     "act": "hold",
+     "spread": 0.0847228781483389,
+     "sigma": 0.03909
+    },
+    {
+     "pair": "COP/XOM",
+     "pa": 140.28,
+     "pb": 162.38,
+     "act": "none",
+     "spread": 0.04393339411210362,
+     "sigma": 0.04689
+    },
+    {
+     "pair": "KO/PM",
+     "pa": 94.05,
+     "pb": 180.425,
+     "act": "hold",
+     "spread": 0.10993168948733456,
+     "sigma": 0.04524
+    },
+    {
+     "pair": "DIS/MA",
+     "pa": 131.445,
+     "pb": 664.25,
+     "act": "open",
+     "spread": 0.10300630468773342,
+     "shortSym": "DIS",
+     "longSym": "MA",
+     "sigma": 0.050429
+    },
+    {
+     "pair": "GILD/PFE",
+     "pa": 174.68,
+     "pb": 28.285,
+     "act": "hold",
+     "spread": 0.17756510771122425,
+     "sigma": 0.047204
+    },
+    {
+     "pair": "AZO/TMUS",
+     "pa": 3227.04,
+     "pb": 169.83,
+     "act": "hold",
+     "spread": -0.1507221646227932,
+     "sigma": 0.054945
+    },
+    {
+     "pair": "COST/NEE",
+     "pa": 1077.03,
+     "pb": 85.625,
+     "act": "none",
+     "spread": 0.030530647992877746,
+     "sigma": 0.043856
+    },
+    {
+     "pair": "DE/JNJ",
+     "pa": 655.94,
+     "pb": 266.68,
+     "act": "none",
+     "spread": 0.0042722389278033734,
+     "sigma": 0.055851
+    }
+   ]
+  }
+ },
+ "books": {
+  "orb": {
+   "pnl": -4931.150307999993,
+   "fills": 225,
+   "halted": true,
+   "at": "2026-12-01T20:56:00.756Z"
+  },
+  "fade": {
+   "pnl": -2675.3594740000044,
+   "fills": 89,
+   "halted": true,
+   "manualHalt": "2026-11-16",
+   "at": "2026-12-01T20:56:00.756Z"
+  },
+  "pair": {
+   "pnl": -249.60998799999925,
+   "fills": 12,
+   "halted": false,
+   "at": "2026-12-01T20:56:00.756Z"
+  }
+ },
+ "date": "2026-12-01",
+ "open": "2026-12-01T14:30:00.000Z",
+ "close": "2026-12-01T21:00:00.000Z",
+ "orders": [
+  {
+   "at": "2026-12-01T20:45:00.099Z",
+   "symbol": "DIS",
+   "qty": "11",
+   "side": "sell",
+   "type": "market",
+   "time_in_force": "day",
+   "client_order_id": "pair-20261201-o-DIS",
+   "sent": true,
+   "result": "pending_new",
+   "id": "75f09028-f1d3-445b-a6fb-f5ab7af6bf02"
+  },
+  {
+   "at": "2026-12-01T20:45:00.159Z",
+   "symbol": "MA",
+   "qty": "2",
+   "side": "buy",
+   "type": "market",
+   "time_in_force": "day",
+   "client_order_id": "pair-20261201-o-MA",
+   "sent": true,
+   "result": "pending_new",
+   "id": "7627a4a0-8e76-451e-99ae-0aff625f3556"
+  }
+ ],
+ "log": [
+  "18:46:19Z books {\"orb\":{\"pnl\":-4931.150307999993,\"fills\":225,\"halted\":true,\"at\":\"2026-12-01T18:46:19.081Z\"},\"fade\":{\"pnl\":-2675.3594740000044,\"fills\":89,\"halted\":true,\"manualHalt\":\"2026-11-16\",\"at\":\"2026-12-01T18:46:19.081Z\"},\"pair\":{\"pnl\":-241.05948799999987,\"fills\":10,\"halted\":false,\"at\":\"2026-12-01T18:46:19.081Z\"}}",
+  "20:45:00Z ORDER pair-20261201-o-DIS pending_new",
+  "20:45:00Z ORDER pair-20261201-o-MA pending_new",
+  "20:56:00Z books {\"orb\":{\"pnl\":-4931.150307999993,\"fills\":225,\"halted\":true,\"at\":\"2026-12-01T20:56:00.756Z\"},\"fade\":{\"pnl\":-2675.3594740000044,\"fills\":89,\"halted\":true,\"manualHalt\":\"2026-11-16\",\"at\":\"2026-12-01T20:56:00.756Z\"},\"pair\":{\"pnl\":-249.60998799999925,\"fills\":12,\"halted\":false,\"at\":\"2026-12-01T20:56:00.756Z\"}}"
+ ],
+ "calls": 253,
+ "endedAt": "2026-12-01T20:56:00.756Z"
+}
