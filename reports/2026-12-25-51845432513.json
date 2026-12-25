@@ -1,0 +1,15 @@
+{
+ "version": "x3-1.5",
+ "trading": true,
+ "startedAt": "2026-12-25T20:44:23.635Z",
+ "runId": "51845432513",
+ "phases": {},
+ "books": {},
+ "date": "2026-12-25",
+ "orders": [],
+ "log": [
+  "20:44:23Z outside test window 2026-12-25"
+ ],
+ "calls": 1,
+ "endedAt": "2026-12-25T20:44:23.745Z"
+}
