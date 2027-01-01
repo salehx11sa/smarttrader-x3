@@ -1,0 +1,13 @@
+{
+ "version": "x3-1.5",
+ "fatal": "GET /v2/account -> 401 unauthorized.",
+ "runId": "53177184235",
+ "date": "2027-01-01",
+ "books": {},
+ "orders": [],
+ "log": [
+  "18:00:45Z FATAL GET /v2/account -> 401 unauthorized."
+ ],
+ "calls": 1,
+ "endedAt": "2027-01-01T18:00:45.307Z"
+}
